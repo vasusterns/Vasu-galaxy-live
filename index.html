@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#050b18" />
+  <meta name="description" content="Explore Earth in a realistic interactive 3D globe." />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <title>VASU GALAXY LIVE</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">🌍</span><div><b>VASU GALAXY LIVE</b><small>EARTH EXPLORER · VERSION 1.0</small></div></div>
+      <span class="live"><i></i> ONLINE MAP</span>
+    </header>
+    <main>
+      <section class="hero">
+        <div><p class="eyebrow">YOUR PLANET, EXPLORED</p><h1>Explore <em>Earth</em></h1><p class="sub">A rotating 3D view of our home planet.</p></div>
+        <div class="searchbox"><input id="placeSearch" placeholder="Search a city or country..." autocomplete="off"/><button id="searchBtn">SEARCH</button></div>
+      </section>
+      <section class="viewer">
+        <div id="globeViz" aria-label="Interactive 3D Earth globe"></div>
+        <div class="hint">Drag to rotate · Pinch or scroll to zoom</div>
+        <div class="globe-actions"><button id="resetBtn">⟳ Reset view</button><button id="nightBtn">🌙 Night view</button></div>
+      </section>
+      <section class="details">
+        <div class="section-head"><div><p class="eyebrow">LOCATION EXPLORER</p><h2>Place information</h2></div><span class="pill">WORLDWIDE</span></div>
+        <div class="info-grid">
+          <article><small>SELECTED PLACE</small><b id="placeName">Earth</b></article>
+          <article><small>LATITUDE</small><b id="latValue">—</b></article>
+          <article><small>LONGITUDE</small><b id="lngValue">—</b></article>
+        </div>
+        <p class="notice" id="status">Search for a city or country to fly to its location. You can also rotate the globe.</p>
+      </section>
+      <footer>Made for VasuStern · Map imagery and geocoding require an internet connection.</footer>
+    </main>
+  </div>
+  <script src="https://unpkg.com/globe.gl"></script>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
